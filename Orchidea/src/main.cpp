@@ -746,7 +746,7 @@ void loop() {
       float h = dht.readHumidity();
       float t = dht.readTemperature();
 
-      float tmeam = t + temp/2;
+      float tmeam = (t + temp) / 2.0;
 
       // Конвектируем h в строки
       
