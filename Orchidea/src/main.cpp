@@ -746,7 +746,7 @@ void loop() {
       float h = dht.readHumidity();
       float t = dht.readTemperature();
 
-      float tmeam = (t + temp) / 2.0;
+      float tmeam = (t + temp) / 2.0; //Среднее значение температуры двух датчиков (DHT22 и BMP180) для более точного измерения температуры окружающей среды
 
       // Конвектируем h в строки
       
